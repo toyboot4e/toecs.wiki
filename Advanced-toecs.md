@@ -2,6 +2,23 @@
 
 ## User ergonomics
 
+### Non-system function should prefer `&ComponentPool<T>` to `&Comp<T>` or `&CompMut<T>`
+
+Both `Comp<T>` and `CompMut<T>` implements `AsRef<ComponentPool<T>>`, so this is a useful tip:
+
+```rust
+pub fn walk_entity(
+    entity: Entity,
+    pos: mdl::Pos,
+    dir: mdl::Dir8,
+    body: &mut ComponentPool<mdl::Body>,
+    view_body: &mut ComponentPool<ViewBody>,
+    stage: &res::Stage,
+) {
+    /* ~~~~ */
+}
+```
+
 ### API over world data
 
 Entity hierarchy API automatically borrows their context automatically:
