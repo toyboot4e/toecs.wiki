@@ -29,7 +29,7 @@ assert_eq!(*world.res::<usize>(), 11);
 
 ## ComponentPool: series of `T`, each of which is associated with an `Entity`
 
-Non-unique thing in a `World` is referred to as `Entity`:
+Non-unique thing in a `World` is referred to as an `Entity`:
 
 ```rust
 let entity = world.spawn_empty();
@@ -55,7 +55,7 @@ Components can be inserted to `Entity`:
 world.insert(entity, Body::default());
 ```
 
-Component pool can be borrowed from the world:
+Component pool can be borrowed from the world, just like a resource:
 
 ```rust
 {
