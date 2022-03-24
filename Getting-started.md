@@ -69,7 +69,7 @@ assert_eq!(world.comp::<Body>().pos.into(), [10, 10]);
 
 ## System: function that borrows `World` data
 
-World data can be borrowed as `Res<T>`, `ResMut<T>`, `Comp<T>` or `CompMut<T>`. Let's make a function that takes some number of them:
+World data can be borrowed as `Res<T>`, `ResMut<T>`, `Comp<T>` or `CompMut<T>`. Let's make a function that takes some of them:
 
 ```rust
 fn print_system(u: Res<usize>, body: Comp<Body>) {
