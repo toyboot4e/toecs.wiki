@@ -35,7 +35,7 @@ Non-unique thing in a `World` is referred to as an `Entity`:
 let entity = world.spawn_empty();
 ```
 
-`Entity` can be associated with any numbers of components. `Component` types needs to be explicitly defined and registered:
+`Entity` can be associated with any numbers of components. `Component` types need to be explicitly defined and registered:
 
 ```rust
 use vek::Vec2;
