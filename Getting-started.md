@@ -12,7 +12,7 @@ Most of our game data will be in the world.
 
 ## Resource: instance of a type
 
-`Resource` is implemented for every type that are `Send + Sync + 'static`. They can be inserted into the world:
+`Resource` is implemented for every type that is `Send + Sync + 'static`. They can be inserted into the world:
 
 ```rust
 world.set_res(1usize);
