@@ -57,7 +57,7 @@ world.insert_set(entity, NodeSet { /* ~~ */ }
 #[derive(Debug, Componnet)]
 A;
 
-// set of component set s is a component set
+// set of component sets is a component set
 world.insert_set(entity, ((
     // set of components is a component set
     (A, A ,A),
