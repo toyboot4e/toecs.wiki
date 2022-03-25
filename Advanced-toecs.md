@@ -36,12 +36,12 @@ pub fn update_hierarchy_system(
 ) { /* ~~~~ */ }
 ```
 
-### Named component set]
+### Named component set
 
 A.k.a. component bundle:
 
 ```rust
-#[derive(Debug, Default. ComponentSet)]
+#[derive(Debug, Default, ComponentSet)]
 pub struct NodeSet {
     pub node: Node,
     pub local: tfm::LocalTransform,
@@ -49,7 +49,22 @@ pub struct NodeSet {
 }
 
 world.insert_set(entity, NodeSet { /* ~~ */ }
-```
+``` 
+
+### Component set is a wide term
+
+```rust
+#[derive(Debug, Componnet)]
+A;
+
+// set of component set s is a component set
+world.insert_set(entity, ((
+    // set of components is a component set
+    (A, A ,A),
+    // component is a component set
+    A,
+));
+``` 
 
 ## Advanced systems
 
